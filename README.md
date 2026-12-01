@@ -64,3 +64,8 @@ Visit my personal website: [https://github.com/hsu-chih-yu/hsu-chih-yu.github.io
 | 8 (Midterm) | 33 | UVa 10929 | You can say 11 | Accepted | [README](On-Site_Examinations/Week8_33_UVa10929/README.md) |
 | 8 (Midterm) | 34 | UVa 10327 | Flip Sort | Accepted | [README](On-Site_Examinations/Week8_34_UVa10327/README.md) |
 | 8 (Midterm) | 35 | UVa 10394 | Twin Primes | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week8_35_UVa10394/README.md) |
+| 9 | 36 | UVa 494 | Kindergarten Counting Game | Accepted | [README](On-Site_Examinations/Week9_36_UVa494/README.md) |
+| 9 | 37 | UVa 10008 | What's Cryptanalysis? | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_37_UVa10008/README.md) |
+| 9 | 38 | UVa 10062 | Tell me the frequencies! | Accepted | [README](On-Site_Examinations/Week9_38_UVa10062/README.md) |
+| 9 | 39 | UVa 10222 | Decode the Mad man | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_39_UVa10222/README.md) |
+| 9 | 40 | UVa 10252 | Common Permutation | Accepted | [README](On-Site_Examinations/Week9_40_UVa10252/README.md) |
