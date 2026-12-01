@@ -58,3 +58,14 @@ Visit my personal website: [https://github.com/hsu-chih-yu/hsu-chih-yu.github.io
 | 7 | 27 | UVa 10611 | The Playboy Chimp | Accepted (original) → Improved | [README](On-Site_Examinations/Week7_27_UVa10611/README.md) |
 | 7 | 28 | UVa 10327 | Flip Sort | Accepted | [README](On-Site_Examinations/Week7_28_UVa10327/README.md) |
 | 7 | 29 | UVa 10810 | Ultra-QuickSort | Time Limit Exceeded (initial) → Revised | [README](On-Site_Examinations/Week7_29_UVa10810/README.md) |
+| 8 (Midterm) | 30 | UVa 11547 | Automatic Answer | Accepted | [README](On-Site_Examinations/Week8_30_UVa11547/README.md) |
+| 8 (Midterm) | 31 | UVa 11461 | Square Numbers | Accepted | [README](On-Site_Examinations/Week8_31_UVa11461/README.md) |
+| 8 (Midterm) | 32 | UVa 11559 | Event Planning | Accepted | [README](On-Site_Examinations/Week8_32_UVa11559/README.md) |
+| 8 (Midterm) | 33 | UVa 10929 | You can say 11 | Accepted | [README](On-Site_Examinations/Week8_33_UVa10929/README.md) |
+| 8 (Midterm) | 34 | UVa 10327 | Flip Sort | Accepted | [README](On-Site_Examinations/Week8_34_UVa10327/README.md) |
+| 8 (Midterm) | 35 | UVa 10394 | Twin Primes | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week8_35_UVa10394/README.md) |
+| 9 | 36 | UVa 494 | Kindergarten Counting Game | Accepted | [README](On-Site_Examinations/Week9_36_UVa494/README.md) |
+| 9 | 37 | UVa 10008 | What's Cryptanalysis? | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_37_UVa10008/README.md) |
+| 9 | 38 | UVa 10062 | Tell me the frequencies! | Accepted | [README](On-Site_Examinations/Week9_38_UVa10062/README.md) |
+| 9 | 39 | UVa 10222 | Decode the Mad man | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_39_UVa10222/README.md) |
+| 9 | 40 | UVa 10252 | Common Permutation | Accepted | [README](On-Site_Examinations/Week9_40_UVa10252/README.md) |
