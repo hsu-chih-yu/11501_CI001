@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 11547
 - **Problem Title:** Automatic Answer
-- **Problem Link:** https://onlinejudge.org/external/115/11547.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2542
 - **Exam:** Week 8 Midterm — No. 1 (Easy)
 - **Language / Version:** C++
 - **Submission Result:** Accepted

@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 12503
 - **Problem Title:** Robot Instructions
-- **Problem Link:** https://onlinejudge.org/external/125/12503.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3947
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva12503.cpp](./src/uva12503.cpp)

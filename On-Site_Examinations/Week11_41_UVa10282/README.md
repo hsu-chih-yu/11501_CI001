@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 10282
 - **Problem Title:** Babelfish
-- **Problem Link:** https://onlinejudge.org/external/102/10282.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1223
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva10282.cpp](./src/uva10282.cpp)

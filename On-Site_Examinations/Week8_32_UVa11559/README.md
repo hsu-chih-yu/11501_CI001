@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 11559
 - **Problem Title:** Event Planning
-- **Problem Link:** https://onlinejudge.org/external/115/11559.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2595
 - **Exam:** Week 8 Midterm — No. 4 (Regular)
 - **Language / Version:** C++
 - **Submission Result:** Accepted

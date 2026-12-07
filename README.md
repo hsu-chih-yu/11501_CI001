@@ -71,10 +71,10 @@ Visit my personal website: [https://github.com/hsu-chih-yu/hsu-chih-yu.github.io
 | 9 | 40 | UVa 10252 | Common Permutation | Accepted | [README](On-Site_Examinations/Week9_40_UVa10252/README.md) |
 | 11 | 41 | UVa 10282 | Babelfish | Accepted | [README](On-Site_Examinations/Week11_41_UVa10282/README.md) |
 | 11 | 42 | UVa 496 | Simply Subsets | Accepted | [README](On-Site_Examinations/Week11_42_UVa496/README.md) |
-| 11 | 43 | UVa 10226 | Hardwood Species | Wrong Answer (initial) → Accepted | [README](On-Site_Examinations/Week11_43_UVa10226/README.md) |
+| 11 | 43 | UVa 10226 | Hardwood Species | Accepted | [README](On-Site_Examinations/Week11_43_UVa10226/README.md) |
 | 12 | 44 | UVa 11875 | Brick Game | Accepted | [README](On-Site_Examinations/Week12_44_UVa11875/README.md) |
-| 12 | 45 | UVa 11942 | Lumberjack Sequencing | Wrong Answer (initial) → Accepted | [README](On-Site_Examinations/Week12_45_UVa11942/README.md) |
-| 12 | 46 | UVa 11462 | Age Sort | Wrong Answer (initial) → Accepted | [README](On-Site_Examinations/Week12_46_UVa11462/README.md) |
+| 12 | 45 | UVa 11942 | Lumberjack Sequencing | Accepted | [README](On-Site_Examinations/Week12_45_UVa11942/README.md) |
+| 12 | 46 | UVa 11462 | Age Sort | Accepted | [README](On-Site_Examinations/Week12_46_UVa11462/README.md) |
 | 12 | 47 | UVa 10041 | Vito's Family | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week12_47_UVa10041/README.md) |
 | 12 | 48 | UVa 11849 | CD | Accepted | [README](On-Site_Examinations/Week12_48_UVa11849/README.md) |
 | 12 | 49 | UVa 10057 | A Mid-Summer Night's Dream | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week12_49_UVa10057/README.md) |

@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 10684
 - **Problem Title:** The Jackpot
-- **Problem Link:** https://onlinejudge.org/external/106/10684.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1625
 - **Language / Version:** C++
 - **Submission Result:** Wrong Answer (initial) → Revised
 - **Source Code (Initial/Fail):** [src/uva10684_fail.cpp](./src/uva10684_fail.cpp)

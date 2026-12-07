@@ -5,10 +5,9 @@
 - **Platform:** UVa
 - **Problem ID:** 11462
 - **Problem Title:** Age Sort
-- **Problem Link:** https://onlinejudge.org/external/114/11462.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2457
 - **Language / Version:** C++
-- **Submission Result:** Wrong Answer (initial) → Accepted
-- **Source Code (Initial/Fail):** [src/uva11462_fail.cpp](./src/uva11462_fail.cpp)
+- **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva11462.cpp](./src/uva11462.cpp)
 - **Review Date:** 2026-12-07
 
@@ -46,42 +45,10 @@ WHILE read n AND n != 0:
     PRINT a[n-1] + newline
 END
 ```
-## 5. Fail Code vs Correct Code
+## 5. Correct Code
 
-> 考試中提交 2 次：第 1 次行尾多一個空白（WA，即下方 Fail Code），第 2 次修正後 AC。
+> 考試中第 2 次提交 AC。第 1 次 WA 是因為行尾多輸出一個空白。
 
-### Fail Code
-```cpp
-#include <iostream>
-#include <vector>
-#include <algorithm>
-
-using namespace std;
-
-int main()
-{
-    int c;
-    while(cin >> c && c != 0){
-        vector<int> a;
-        for(int i = 0; i < c; i++){
-            int n;
-            cin >> n;
-            a.push_back(n);
-        }
-        sort(a.begin(), a.end());
-        for(int i = 0; i < c; i++){
-            cout << a[i] << " ";
-        }
-        cout << "\n";
-    }
-    return 0;
-}
-```
-**Why it failed:**
-- **技術原因：** 迴圈對每個數字都輸出 `a[i] << " "`，最後一個數字後面也多了一個空白，評測採嚴格比對，行尾空白導致 WA。
-- **暴露問題的測資：** `3` / `3 1 2` → 正確輸出 `1 2 3`，錯誤程式輸出 `1 2 3 `（行尾多空白）。
-
-### Correct Code
 ```cpp
 #include <iostream>
 #include <vector>

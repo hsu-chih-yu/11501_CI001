@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 11875
 - **Problem Title:** Brick Game
-- **Problem Link:** https://onlinejudge.org/external/118/11875.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2986
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva11875.cpp](./src/uva11875.cpp)

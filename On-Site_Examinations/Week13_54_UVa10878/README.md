@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 10878
 - **Problem Title:** Decode the Tape
-- **Problem Link:** https://onlinejudge.org/external/108/10878.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1819
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva10878.cpp](./src/uva10878.cpp)

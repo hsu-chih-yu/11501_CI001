@@ -5,10 +5,9 @@
 - **Platform:** UVa
 - **Problem ID:** 11942
 - **Problem Title:** Lumberjack Sequencing
-- **Problem Link:** https://onlinejudge.org/external/119/11942.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3093
 - **Language / Version:** C++
-- **Submission Result:** Wrong Answer (initial) → Accepted
-- **Source Code (Initial/Fail):** [src/uva11942_fail.cpp](./src/uva11942_fail.cpp)
+- **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva11942.cpp](./src/uva11942.cpp)
 - **Review Date:** 2026-12-07
 
@@ -48,65 +47,10 @@ REPEAT N times:
     IF dec OR inc THEN PRINT "Ordered" ELSE PRINT "Unordered"
 END
 ```
-## 5. Fail Code vs Correct Code
+## 5. Correct Code
 
-> 考試中共提交 3 次（另有 2 次誤選 C 語言導致 Compile Error，不計入）：第 1 次多讀了 `s >> p`；第 2 次把比較改成非嚴格（即下方 Fail Code），仍 WA；第 3 次刪掉 `s >> p` 並改回嚴格比較後 AC。
+> 考試中第 3 次提交 AC（另有 2 次誤選 C 語言導致 Compile Error）。前兩次 WA 是因為多寫了 `s >> p`，把每行第一個數字讀掉沒有比較。
 
-### Fail Code
-```cpp
-#include <iostream>
-#include <vector>
-#include <sstream>
-#include <string>
-
-using namespace std;
-
-int main()
-{
-    int c;
-    cin>>c;
-    cout << "Lumberjacks:\n";
-    cin.ignore();
-    for(int i = 1; i <= c; i++){
-        string a;
-        getline(cin, a);
-        stringstream s;
-        s << a;
-        int n;
-        int p = -1;
-        s >> p;
-        vector<int> arr;
-        while(s >> n){
-            arr.push_back(n);
-        }
-        int len = arr.size();
-        bool f = true, fs = true;
-        for(int i = 1; i < len; i++){
-            if(arr[i] > arr[i - 1]){
-                f = false;
-                break;
-            }
-        }
-        for(int i = 1; i < len; i++){
-            if(arr[i] < arr[i - 1]){
-                fs = false;
-                break;
-            }
-        }
-        if(f | fs){
-            cout << "Ordered\n";
-        }else{
-            cout << "Unordered\n";
-        }
-    }
-    return 0;
-}
-```
-**Why it failed:**
-- **技術原因：** 程式先執行 `s >> p`，把每行的**第一個數字**讀進 `p` 後就丟掉了，等於只檢查後 9 個數字。題目每行就是 10 個鬍子長度，並沒有「個數」欄位。
-- **暴露問題的測資：** `5 1 2 3 4 6 7 8 9 10` → 正確為 `Unordered`（5 > 1），錯誤程式忽略 5 後看到 1~10 遞增，輸出 `Ordered`。（題目範例三組的第一個數字恰好不影響結果，所以範例會過。）
-
-### Correct Code
 ```cpp
 #include <iostream>
 #include <vector>
@@ -162,7 +106,7 @@ int main()
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
 | 題目範例 | 3 組 | `Ordered`、`Unordered`、`Ordered` | 與預期相同 | 基本功能 |
-| 首項破壞單調 | `5 1 2 3 4 6 7 8 9 10` | `Unordered` | `Unordered` | 驗證第一個數字有被檢查（錯誤版本輸出 `Ordered`） |
+| 首項破壞單調 | `5 1 2 3 4 6 7 8 9 10` | `Unordered` | `Unordered` | 驗證第一個數字有被檢查 |
 
 ## 7. Reflection
 

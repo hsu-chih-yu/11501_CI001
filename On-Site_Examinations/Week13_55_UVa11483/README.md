@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 11483
 - **Problem Title:** Code Creator
-- **Problem Link:** https://onlinejudge.org/external/114/11483.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2478
 - **Language / Version:** C++
 - **Submission Result:** Wrong Answer (initial) → Revised
 - **Source Code (Initial/Fail):** [src/uva11483_fail.cpp](./src/uva11483_fail.cpp)

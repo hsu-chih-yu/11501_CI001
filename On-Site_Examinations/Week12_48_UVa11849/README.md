@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 11849
 - **Problem Title:** CD
-- **Problem Link:** https://onlinejudge.org/external/118/11849.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2949
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva11849.cpp](./src/uva11849.cpp)

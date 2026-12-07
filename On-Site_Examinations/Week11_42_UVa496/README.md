@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 496
 - **Problem Title:** Simply Subsets
-- **Problem Link:** https://onlinejudge.org/external/4/496.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=437
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva496.cpp](./src/uva496.cpp)

@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 12403
 - **Problem Title:** Save Setu
-- **Problem Link:** https://onlinejudge.org/external/124/12403.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3834
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva12403.cpp](./src/uva12403.cpp)

@@ -5,10 +5,9 @@
 - **Platform:** UVa
 - **Problem ID:** 10226
 - **Problem Title:** Hardwood Species
-- **Problem Link:** https://onlinejudge.org/external/102/10226.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1167
 - **Language / Version:** C++
-- **Submission Result:** Wrong Answer (initial) → Accepted
-- **Source Code (Initial/Fail):** [src/uva10226_fail.cpp](./src/uva10226_fail.cpp)
+- **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva10226.cpp](./src/uva10226.cpp)
 - **Review Date:** 2026-12-07
 
@@ -51,49 +50,10 @@ REPEAT T times:
     PRINT blank line
 END
 ```
-## 5. Fail Code vs Correct Code
+## 5. Correct Code
 
-> 考試中共提交 3 次：第 1 次多印了除錯用的 `nums` 與次數（WA）；第 2 次拿掉除錯輸出但仍 WA（即下方 Fail Code）；第 3 次 AC。
+> 考試中第 3 次提交 AC。前兩次 WA 分別是多印了除錯輸出，以及每筆測資後沒有輸出空行。
 
-### Fail Code
-```cpp
-#include <iostream>
-#include <iomanip>
-#include <map>
-#include <string>
-using namespace std;
-
-int main()
-{
-    int c;
-    cin >> c;
-    string k;
-    getline(cin, k);
-    getline(cin, k);
-    while(c--){
-        map<string, float> m;
-        string s;
-        int nums = 0;
-        while(getline(cin, s)){
-            int c = s.size();
-            if(c == 0)break;
-            m[s]++;
-            nums++;
-        }
-        for(auto& a : m){
-            float ans = a.second / nums *100;
-            cout << a.first << " " << fixed << setprecision(4) << ans << "\n";
-        }
-    }
-
-    return 0;
-}
-```
-**Why it failed:**
-- **技術原因：** 題目要求相鄰兩筆測資的輸出以空行隔開，Fail Code 在每筆測資輸出後沒有印空行，多筆測資時輸出全部黏在一起。
-- **暴露問題的測資：** 兩筆測資（`A` 一棵、`B` 一棵）→ 正確應為 `A 100.0000`、空行、`B 100.0000`；錯誤程式輸出兩行之間沒有空行。
-
-### Correct Code
 ```cpp
 #include <iostream>
 #include <iomanip>
@@ -136,7 +96,7 @@ int main()
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
 | 題目範例 | 1 筆測資、29 棵樹 | `Ash 13.7931` … `Yellow Birch 3.4483` | 與預期相同 | 驗證排序與百分比格式 |
-| 多筆測資 | 2 筆：`Ash Ash Oak` / `Pine` | `Ash 66.6667`、`Oak 33.3333`、空行、`Pine 100.0000` | 與預期相同 | 驗證測資之間的空行（錯誤版本缺空行） |
+| 多筆測資 | 2 筆：`Ash Ash Oak` / `Pine` | `Ash 66.6667`、`Oak 33.3333`、空行、`Pine 100.0000` | 與預期相同 | 驗證測資之間的空行 |
 
 ## 7. Reflection
 

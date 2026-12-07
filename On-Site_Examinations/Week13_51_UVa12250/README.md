@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 12250
 - **Problem Title:** Language Detection
-- **Problem Link:** https://onlinejudge.org/external/122/12250.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3402
 - **Language / Version:** C++
 - **Submission Result:** Accepted
 - **Source Code (Final/Accepted):** [src/uva12250.cpp](./src/uva12250.cpp)

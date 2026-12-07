@@ -5,7 +5,7 @@
 - **Platform:** UVa
 - **Problem ID:** 10057
 - **Problem Title:** A Mid-Summer Night's Dream
-- **Problem Link:** https://onlinejudge.org/external/100/10057.pdf
+- **Problem Link:** https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=998
 - **Language / Version:** C++
 - **Submission Result:** Wrong Answer (initial) → Revised
 - **Source Code (Initial/Fail):** [src/uva10057_fail.cpp](./src/uva10057_fail.cpp)
