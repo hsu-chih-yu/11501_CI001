@@ -58,3 +58,29 @@ Visit my personal website: [https://github.com/hsu-chih-yu/hsu-chih-yu.github.io
 | 7 | 27 | UVa 10611 | The Playboy Chimp | Accepted (original) → Improved | [README](On-Site_Examinations/Week7_27_UVa10611/README.md) |
 | 7 | 28 | UVa 10327 | Flip Sort | Accepted | [README](On-Site_Examinations/Week7_28_UVa10327/README.md) |
 | 7 | 29 | UVa 10810 | Ultra-QuickSort | Time Limit Exceeded (initial) → Revised | [README](On-Site_Examinations/Week7_29_UVa10810/README.md) |
+| 8 (Midterm) | 30 | UVa 11547 | Automatic Answer | Accepted | [README](On-Site_Examinations/Week8_30_UVa11547/README.md) |
+| 8 (Midterm) | 31 | UVa 11461 | Square Numbers | Accepted | [README](On-Site_Examinations/Week8_31_UVa11461/README.md) |
+| 8 (Midterm) | 32 | UVa 11559 | Event Planning | Accepted | [README](On-Site_Examinations/Week8_32_UVa11559/README.md) |
+| 8 (Midterm) | 33 | UVa 10929 | You can say 11 | Accepted | [README](On-Site_Examinations/Week8_33_UVa10929/README.md) |
+| 8 (Midterm) | 34 | UVa 10327 | Flip Sort | Accepted | [README](On-Site_Examinations/Week8_34_UVa10327/README.md) |
+| 8 (Midterm) | 35 | UVa 10394 | Twin Primes | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week8_35_UVa10394/README.md) |
+| 9 | 36 | UVa 494 | Kindergarten Counting Game | Accepted | [README](On-Site_Examinations/Week9_36_UVa494/README.md) |
+| 9 | 37 | UVa 10008 | What's Cryptanalysis? | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_37_UVa10008/README.md) |
+| 9 | 38 | UVa 10062 | Tell me the frequencies! | Accepted | [README](On-Site_Examinations/Week9_38_UVa10062/README.md) |
+| 9 | 39 | UVa 10222 | Decode the Mad man | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week9_39_UVa10222/README.md) |
+| 9 | 40 | UVa 10252 | Common Permutation | Accepted | [README](On-Site_Examinations/Week9_40_UVa10252/README.md) |
+| 11 | 41 | UVa 10282 | Babelfish | Accepted | [README](On-Site_Examinations/Week11_41_UVa10282/README.md) |
+| 11 | 42 | UVa 496 | Simply Subsets | Accepted | [README](On-Site_Examinations/Week11_42_UVa496/README.md) |
+| 11 | 43 | UVa 10226 | Hardwood Species | Accepted | [README](On-Site_Examinations/Week11_43_UVa10226/README.md) |
+| 12 | 44 | UVa 11875 | Brick Game | Accepted | [README](On-Site_Examinations/Week12_44_UVa11875/README.md) |
+| 12 | 45 | UVa 11942 | Lumberjack Sequencing | Accepted | [README](On-Site_Examinations/Week12_45_UVa11942/README.md) |
+| 12 | 46 | UVa 11462 | Age Sort | Accepted | [README](On-Site_Examinations/Week12_46_UVa11462/README.md) |
+| 12 | 47 | UVa 10041 | Vito's Family | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week12_47_UVa10041/README.md) |
+| 12 | 48 | UVa 11849 | CD | Accepted | [README](On-Site_Examinations/Week12_48_UVa11849/README.md) |
+| 12 | 49 | UVa 10057 | A Mid-Summer Night's Dream | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week12_49_UVa10057/README.md) |
+| 12 | 50 | UVa 10684 | The Jackpot | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week12_50_UVa10684/README.md) |
+| 13 | 51 | UVa 12250 | Language Detection | Accepted | [README](On-Site_Examinations/Week13_51_UVa12250/README.md) |
+| 13 | 52 | UVa 12403 | Save Setu | Accepted | [README](On-Site_Examinations/Week13_52_UVa12403/README.md) |
+| 13 | 53 | UVa 12503 | Robot Instructions | Accepted | [README](On-Site_Examinations/Week13_53_UVa12503/README.md) |
+| 13 | 54 | UVa 10878 | Decode the Tape | Accepted | [README](On-Site_Examinations/Week13_54_UVa10878/README.md) |
+| 13 | 55 | UVa 11483 | Code Creator | Wrong Answer (initial) → Revised | [README](On-Site_Examinations/Week13_55_UVa11483/README.md) |
